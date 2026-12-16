@@ -6,7 +6,7 @@
 /*   By: dluis-ma <dluis-ma@student.42lisboa.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/09 10:33:59 by dluis-ma          #+#    #+#             */
-/*   Updated: 2026/12/15 17:51:03 by dluis-ma         ###   ########.fr       */
+/*   Updated: 2026/12/16 19:03:00 by dluis-ma         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -22,6 +22,10 @@ class Server {
 		~Server();
 		
 		bool createSocket();
+		bool startListening();
+		bool acceptClient();
+		bool setNonBlocking(int fd);
+		bool waitForConnection();
 };
 
 #endif
